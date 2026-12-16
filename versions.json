@@ -1,44 +1,49 @@
 {
   "mclib": {
-    "version": "3.0.3",
+    "version": "3.0.4",
     "changes": {
       "3.0.0": "Modified release.",
       "3.0.1": "mclib encoding fix.",
       "3.0.2": "new localization mechanic",
-      "3.0.3": "Attempt to fix a crash related to spectator hotbars and custom interpolation server crash fix"
+      "3.0.3": "Attempt to fix a crash related to spectator hotbars and custom interpolation server crash fix",
+      "3.0.4": "global update :P"
     }
   },
   "blockbuster": {
-    "version": "3.0.5",
+    "version": "3.0.6",
     "changes": {
       "3.0.0": "Modified release.",
       "3.0.1": "obj outline support",
       "3.0.2": "betterlights support is back!",
       "3.0.3": "bbgun rework + mclib localization support",
       "3.0.4": "test thing",
-      "3.0.5": "snowstorm fix patch"
+      "3.0.5": "snowstorm fix patch",
+      "3.0.6": "global update :P"
     }
   },
   "metamorph": {
-    "version": "2.0.3",
+    "version": "2.0.4",
     "changes": {
       "2.0.0": "Modified release.",
       "2.0.1": "New settings in item morph.",
       "2.0.2": "Creative Morphs GUI optimized and could be updated by R keybing in GUI, Label Morph localization support",
-      "2.0.3": "Label Morph update"
+      "2.0.3": "Label Morph update",
+      "2.0.4": "global update :P"
     }
   },
   "aperture": {
-    "version": "2.0.0",
-    "changes": {
-      "2.0.0": "Modified release."
-    }
-  },
-  "chameleon_morph": {
     "version": "2.0.1",
     "changes": {
       "2.0.0": "Modified release.",
-      "2.0.1": "inverted-sized cube render support."
+      "2.0.1": "Bug fixes"
+    }
+  },
+  "chameleon_morph": {
+    "version": "2.0.2",
+    "changes": {
+      "2.0.0": "Modified release.",
+      "2.0.1": "inverted-sized cube render support.",
+      "2.0.2": "global update :P"
     }
   }
 }
