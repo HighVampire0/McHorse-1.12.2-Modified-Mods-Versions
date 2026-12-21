@@ -35,10 +35,11 @@
     }
   },
   "aperture": {
-    "version": "2.0.1",
+    "version": "2.0.2",
     "changes": {
       "2.0.0": "Modified release.",
-      "2.0.1": "Bug fixes"
+      "2.0.1": "Bug fixes",
+      "2.0.2": "Shader support fully fixed!"
     }
   },
   "chameleon_morph": {
