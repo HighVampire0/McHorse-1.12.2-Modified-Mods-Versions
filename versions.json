@@ -11,7 +11,7 @@
     }
   },
   "blockbuster": {
-    "version": "3.0.6",
+    "version": "3.0.7",
     "changes": {
       "3.0.0": "Modified release.",
       "3.0.1": "obj outline support",
@@ -19,17 +19,19 @@
       "3.0.3": "bbgun rework + mclib localization support",
       "3.0.4": "test thing",
       "3.0.5": "snowstorm fix patch",
-      "3.0.6": "global update :P"
+      "3.0.6": "global update :P",
+      "3.0.7": "image morph patch"
     }
   },
   "metamorph": {
-    "version": "2.0.4",
+    "version": "2.0.5",
     "changes": {
       "2.0.0": "Modified release.",
       "2.0.1": "New settings in item morph.",
       "2.0.2": "Creative Morphs GUI optimized and could be updated by R keybing in GUI, Label Morph localization support",
       "2.0.3": "Label Morph update",
-      "2.0.4": "global update :P"
+      "2.0.4": "global update :P",
+      "2.0.5": "morph optimization reverted!"
     }
   },
   "aperture": {
@@ -40,11 +42,12 @@
     }
   },
   "chameleon_morph": {
-    "version": "2.0.2",
+    "version": "2.0.3",
     "changes": {
       "2.0.0": "Modified release.",
       "2.0.1": "inverted-sized cube render support.",
-      "2.0.2": "global update :P"
+      "2.0.2": "global update :P",
+      "2.0.3": "uhh new things?"
     }
   }
 }
